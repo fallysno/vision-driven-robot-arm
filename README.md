@@ -1,4 +1,4 @@
-# 7-DOF Robotic Arm
+# 6-DOF Camera Controlled Robotic Arm
 
 Short 2–3 sentence description
 
